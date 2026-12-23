@@ -1,20 +1,45 @@
 {
-  "siteTitle": "GERALD PERLAS",
-  "siteSubtitle": "Analog Archive • Minimal • Customizable",
-
-  "siteDescription": "LA digital storyteller. Photography, video, and design by Gerald Perlas — Tech & Innovation Manager at Dermalogica.",
-  "canonicalUrl": "https://geraldperlas.com/",
-  "ogImage": "https://geraldperlas.com/assets/og-cover.jpg",
-
   "about": {
+    "alt": "Gerald Perlas — profile photo",
+    "description": "I'm Gerald Perlas, an LA digital storyteller working where education meets media production. BA Communications (Media Studies) @ CSUDH; Tech & Innovation Manager @ Dermalogica, building technology and visual content that teaches. On my own time I shoot a visual journal and break down the craft — color, framing, motion, and design systems. Toolkit: Premiere, DaVinci Resolve, After Effects, Photoshop, Affinity, ElevenLabs & Firefly. Obstacles fuel my creations. 📷🎥🎨🎬",
     "enabled": true,
     "heading": "Yuh Found Me! 😏",
-    "description": "LA digital storyteller | BA Communications (Media Studies) @ CSUDH | Tech & Innovation Manager @ Dermalogica — crafting educational visuals + personal content with Premiere, Resolve, After Effects, Photoshop, Affinity, ElevenLabs & Firefly. Obstacles fuel my creations. 📷🎥🎨🎬💻✨🚀",
-    "profilePhoto": "assets/profile-placeholder.png",
-    "alt": "Gerald Perlas — profile photo"
+    "profilePhoto": "assets/profile-placeholder.png"
   },
-
+  "bts": {
+    "enabled": true,
+    "hint": "Ask me for access.",
+    "label": "Behind the Scenes",
+    "passwordHash": "e06aa794b4359436689c4deed67d87bba43d3679f2de6d431be4cd53181c5027",
+    "salt": "gp",
+    "url": "bts.html"
+  },
+  "canonicalUrl": "https://geraldperlas.com/",
+  "contact": {
+    "description": "Open to full-time roles, freelance, and collaborations in motion, social video, and educational media. Tell me what you're trying to teach, sell, or explain — I'll bring the visuals.",
+    "email": "geraldperlas@protonmail.com",
+    "emailLabel": "Email",
+    "enableCopyEmail": true,
+    "enableForm": true,
+    "enabled": true,
+    "errorMessage": "Something went wrong. Please email instead.",
+    "formDescription": "Prefer email? Use the address above — either reaches me.",
+    "formHeading": "Message",
+    "formspreeEndpoint": "https://formspree.io/f/xeelbpre",
+    "heading": "Let's Make Something Teachable",
+    "resumeLabel": "Resume",
+    "resumeUrl": "assets/Gerald Perlas_Resume 2026.pdf",
+    "successMessage": "Thank you for your message! I will respond as soon as I can. =]"
+  },
+  "ogImage": "https://geraldperlas.com/assets/og-cover.jpg",
+  "siteDescription": "Gerald Perlas is an LA digital storyteller and education-media producer turning complex topics into cinematic, teachable visuals — motion, color, design, and AI-assisted production.",
+  "siteSubtitle": "Analog Archive • Education Media • Motion & Color",
+  "siteTitle": "GERALD PERLAS",
   "socialLinks": [
+    {
+      "label": "Instagram — Visual Journal",
+      "url": "https://www.instagram.com/kvya_gerald"
+    },
     {
       "label": "Beacons",
       "url": "https://beacons.ai/kvya_gerald"
@@ -23,31 +48,5 @@
       "label": "LinkedIn",
       "url": "https://www.linkedin.com/in/geraldperlas/"
     }
-  ],
-
-  "contact": {
-    "enabled": true,
-    "heading": "Contact",
-    "description": "Open to freelance, collaborations, and full-time opportunities.",
-    "email": "geraldperlas@protonmail.com",
-    "emailLabel": "Email",
-    "enableCopyEmail": true,
-    "resumeUrl": "assets/Gerald Perlas_Resume 2026.pdf",
-    "resumeLabel": "Resume",
-    "enableForm": true,
-    "formHeading": "Message",
-    "formDescription": "This form uses Formspree (works on GitHub Pages).",
-    "formspreeEndpoint": "https://formspree.io/f/xeelbpre",
-    "successMessage": "Thank you for your message! I will respond as soon as I can. =]",
-    "errorMessage": "Something went wrong. Please email instead."
-  },
-
-  "bts": {
-    "enabled": true,
-    "label": "Behind the Scenes",
-    "url": "bts.html",
-    "salt": "gp",
-    "passwordHash": "e06aa794b4359436689c4deed67d87bba43d3679f2de6d431be4cd53181c5027",
-    "hint": "Ask me for access."
-  }
+  ]
 }

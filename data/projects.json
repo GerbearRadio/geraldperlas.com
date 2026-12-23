@@ -1,106 +1,176 @@
 [
   {
-    "id": "urban-silence",
-    "title": "Urban Silence",
-    "category": "photo",
-    "subcategory": "Editorial",
-    "type": "image",
-    "thumb": "assets/sample-photo.svg",
-    "viewerSrc": "assets/sample-photo.svg",
-    "detailPage": "project-urban-silence.html",
-    "year": "2026",
-    "role": "Photography",
-    "meta": "Photo / Editorial",
-    "description": "A quiet editorial photo study focused on composition, negative space, and architectural rhythm.",
-    "tags": [
-      "photo",
-      "editorial",
-      "minimal",
-      "architecture"
-    ],
-    "featured": true,
-    "sortOrder": 1,
-    "gallery": [
-      {
-        "type": "image",
-        "src": "assets/sample-photo.svg"
-      },
-      {
-        "type": "image",
-        "src": "assets/sample-photo.svg"
-      },
-      {
-        "type": "image",
-        "src": "assets/sample-photo.svg"
-      }
-    ]
-  },
-  {
-    "id": "motion-study",
-    "title": "Motion Study",
     "category": "video",
-    "subcategory": "Reel",
-    "type": "video",
-    "thumb": "assets/sample-video-thumb.svg",
-    "viewerSrc": "https://www.youtube.com/embed/dQw4w9WgXcQ",
-    "detailPage": "project-motion-study.html",
-    "year": "2026",
-    "role": "Direction / Edit",
-    "meta": "Video / Reel",
-    "description": "A motion reel exploring pacing, cuts, and typography in a restrained visual system.",
-    "tags": [
-      "video",
-      "motion",
-      "editing",
-      "typography"
-    ],
-    "featured": false,
-    "sortOrder": 2,
+    "description": "The same scene shot on iPhone (Blackmagic Camera app) and Canon + Sigma 18-35mm f/1.8 — settings, aspect ratio, and the reasoning behind every choice. A cheat sheet you can actually use.",
+    "featured": true,
     "gallery": [
-      {
-        "type": "video",
-        "src": "https://www.youtube.com/embed/dQw4w9WgXcQ"
-      },
       {
         "type": "image",
         "src": "assets/sample-video-thumb.svg"
       }
-    ]
+    ],
+    "id": "cinematic-settings",
+    "meta": "Video / Education",
+    "role": "Direction / Camera / Edit",
+    "sortOrder": 1,
+    "status": "in-production",
+    "subcategory": "Education / Camera Craft",
+    "tags": [
+      "education",
+      "cinematic",
+      "mobile-filmmaking",
+      "camera-craft",
+      "tutorial"
+    ],
+    "thumb": "assets/sample-video-thumb.svg",
+    "title": "Cinematic Settings, Explained",
+    "type": "video",
+    "viewerSrc": "assets/sample-video-thumb.svg",
+    "year": "2026"
   },
   {
-    "id": "minimal-identity",
-    "title": "Minimal Identity",
-    "category": "design",
-    "subcategory": "Branding",
-    "type": "image",
-    "thumb": "assets/sample-design.svg",
-    "viewerSrc": "assets/sample-design.svg",
-    "detailPage": "project-minimal-identity.html",
-    "year": "2026",
-    "role": "Brand Design",
-    "meta": "Design / Branding",
-    "description": "A branding concept built around modular type, spacing systems, and neutral visual language.",
-    "tags": [
-      "design",
-      "branding",
-      "identity",
-      "minimal"
+    "category": "video",
+    "description": "A single film-emulation look built in DaVinci Resolve, tested across daylight, golden hour, and tungsten — node tree, before/afters, and what breaks first.",
+    "featured": true,
+    "gallery": [
+      {
+        "type": "image",
+        "src": "assets/sample-video-thumb.svg"
+      }
     ],
-    "featured": false,
+    "id": "color-grade-breakdown",
+    "meta": "Video / Color",
+    "role": "Color / Edit",
+    "sortOrder": 2,
+    "status": "planned",
+    "subcategory": "Color",
+    "tags": [
+      "color",
+      "davinci-resolve",
+      "color-grading",
+      "film-look",
+      "breakdown"
+    ],
+    "thumb": "assets/sample-video-thumb.svg",
+    "title": "One Look, Three Lights",
+    "type": "video",
+    "viewerSrc": "assets/sample-video-thumb.svg",
+    "year": "2026"
+  },
+  {
+    "category": "video",
+    "description": "A 15-second animated title and character-card sequence in After Effects — typography in motion, built for social and community content.",
+    "featured": true,
+    "gallery": [
+      {
+        "type": "image",
+        "src": "assets/sample-video-thumb.svg"
+      }
+    ],
+    "id": "motion-title-sequence",
+    "meta": "Video / Motion",
+    "role": "Motion Design / Animation",
     "sortOrder": 3,
+    "status": "planned",
+    "subcategory": "Motion / Social",
+    "tags": [
+      "motion-social",
+      "after-effects",
+      "typography",
+      "animation",
+      "title-design"
+    ],
+    "thumb": "assets/sample-video-thumb.svg",
+    "title": "Motion Title Sequence",
+    "type": "video",
+    "viewerSrc": "assets/sample-video-thumb.svg",
+    "year": "2026"
+  },
+  {
+    "category": "video",
+    "description": "A complex topic taught in sixty seconds: script, AI-assisted visuals and voice (ElevenLabs, Firefly), captions, and one clear learning objective. Education media, end to end.",
+    "featured": false,
+    "gallery": [
+      {
+        "type": "image",
+        "src": "assets/sample-video-thumb.svg"
+      }
+    ],
+    "id": "educational-explainer",
+    "meta": "Video / Instructional",
+    "role": "Script / Production / AI Workflow",
+    "sortOrder": 4,
+    "status": "planned",
+    "subcategory": "Instructional Media",
+    "tags": [
+      "education",
+      "instructional-design",
+      "ai-workflow",
+      "explainer",
+      "elevenlabs"
+    ],
+    "thumb": "assets/sample-video-thumb.svg",
+    "title": "60-Second Explainer",
+    "type": "video",
+    "viewerSrc": "assets/sample-video-thumb.svg",
+    "year": "2026"
+  },
+  {
+    "category": "design",
+    "description": "Seven posters in seven days under one visual system — modular type, spacing rules, and a palette that holds together across every layout.",
+    "featured": false,
     "gallery": [
       {
         "type": "image",
         "src": "assets/sample-design.svg"
-      },
-      {
-        "type": "image",
-        "src": "assets/sample-design.svg"
-      },
-      {
-        "type": "image",
-        "src": "assets/sample-design.svg"
       }
-    ]
+    ],
+    "id": "poster-series",
+    "meta": "Design / Branding",
+    "role": "Brand Design / Typography",
+    "sortOrder": 5,
+    "status": "planned",
+    "subcategory": "Branding / Typography",
+    "tags": [
+      "branding",
+      "typography",
+      "poster-design",
+      "design-system",
+      "photoshop"
+    ],
+    "thumb": "assets/sample-design.svg",
+    "title": "Seven Posters, One System",
+    "type": "image",
+    "viewerSrc": "assets/sample-design.svg",
+    "year": "2026"
+  },
+  {
+    "category": "photo",
+    "description": "A month of single frames — one shot a day, no reshoots — assembled into a calendar-grid recap. Consistency as a creative constraint.",
+    "featured": false,
+    "gallery": [
+      {
+        "type": "image",
+        "src": "assets/sample-photo.svg"
+      }
+    ],
+    "id": "visual-journal",
+    "meta": "Photo / Journal",
+    "role": "Photography / Direction",
+    "sortOrder": 6,
+    "status": "planned",
+    "subcategory": "Visual Journal",
+    "tags": [
+      "photo",
+      "visual-journal",
+      "documentary",
+      "analog-archive",
+      "storytelling"
+    ],
+    "thumb": "assets/sample-photo.svg",
+    "title": "One Shot a Day",
+    "type": "image",
+    "viewerSrc": "assets/sample-photo.svg",
+    "year": "2027"
   }
 ]
