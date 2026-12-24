@@ -1,37 +1,123 @@
 [
   {
+    "id": "ai-social-video-series",
+    "title": "AI-Assisted Social Video Series",
     "category": "video",
-    "description": "The same scene shot on iPhone (Blackmagic Camera app) and Canon + Sigma 18-35mm f/1.8 — settings, aspect ratio, and the reasoning behind every choice. A cheat sheet you can actually use.",
+    "subcategory": "Social / AI Video",
+    "type": "video",
+    "thumb": "assets/sample-video-thumb.svg",
+    "viewerSrc": "assets/sample-video-thumb.svg",
+    "year": "2026",
+    "role": "Direction / Edit / AI Workflow",
+    "meta": "Video / Social",
+    "description": "Three 15–30s product shorts — one AI-generated, one shot on Canon + Sigma 18-35mm, one hybrid — captioned, hooked, and built for social. Motion titles included.",
+    "tags": [
+      "ai-workflow",
+      "social-video",
+      "video-editing",
+      "motion-social",
+      "generative-video"
+    ],
     "featured": true,
+    "sortOrder": 1,
+    "status": "planned",
     "gallery": [
       {
         "type": "image",
         "src": "assets/sample-video-thumb.svg"
       }
-    ],
-    "id": "cinematic-settings",
-    "meta": "Video / Education",
-    "role": "Direction / Camera / Edit",
-    "sortOrder": 1,
-    "status": "in-production",
-    "subcategory": "Education / Camera Craft",
+    ]
+  },
+  {
+    "id": "instructional-module",
+    "title": "Instructional Multimedia Module",
+    "category": "video",
+    "subcategory": "Instructional Media",
+    "type": "video",
+    "thumb": "assets/sample-video-thumb.svg",
+    "viewerSrc": "assets/sample-video-thumb.svg",
+    "year": "2026",
+    "role": "Instructional Design / Production",
+    "meta": "Video / Instructional",
+    "description": "A complete mini-lesson: learning objective, storyboard, captioned explainer video, and a one-page job aid. Education media, end to end.",
     "tags": [
       "education",
-      "cinematic",
-      "mobile-filmmaking",
-      "camera-craft",
-      "tutorial"
+      "instructional-design",
+      "explainer",
+      "learning-content",
+      "ai-workflow"
     ],
-    "thumb": "assets/sample-video-thumb.svg",
-    "title": "Cinematic Settings, Explained",
+    "featured": true,
+    "sortOrder": 2,
+    "status": "planned",
+    "gallery": [
+      {
+        "type": "image",
+        "src": "assets/sample-video-thumb.svg"
+      }
+    ]
+  },
+  {
+    "id": "brand-campaign-kit",
+    "title": "Brand Campaign Kit",
+    "category": "design",
+    "subcategory": "Branding / Campaign",
+    "type": "image",
+    "thumb": "assets/sample-design.svg",
+    "viewerSrc": "assets/sample-design.svg",
+    "year": "2026",
+    "role": "Art Direction / Design / Retouching",
+    "meta": "Design / Campaign",
+    "description": "One visual system across posters, social cutdowns, and retouched product photography — a beauty-flavored campaign built to travel across formats.",
+    "tags": [
+      "branding",
+      "art-direction",
+      "poster-design",
+      "photo-retouching",
+      "social"
+    ],
+    "featured": true,
+    "sortOrder": 3,
+    "status": "planned",
+    "gallery": [
+      {
+        "type": "image",
+        "src": "assets/sample-design.svg"
+      }
+    ]
+  },
+  {
+    "id": "sound-design-reel",
+    "title": "Sound Design Reel",
+    "category": "video",
+    "subcategory": "Audio",
     "type": "video",
+    "thumb": "assets/sample-video-thumb.svg",
     "viewerSrc": "assets/sample-video-thumb.svg",
-    "year": "2026"
+    "year": "2026",
+    "role": "Sound Design / Audio Engineering",
+    "meta": "Video / Audio",
+    "description": "Thirty seconds of redesigned audio: a muted clip rebuilt from silence, plus interface and UX sounds. The @gerbearradio.wav side of the archive.",
+    "tags": [
+      "audio",
+      "sound-design",
+      "ux-sound",
+      "music"
+    ],
+    "featured": false,
+    "sortOrder": 4,
+    "status": "planned",
+    "gallery": [
+      {
+        "type": "image",
+        "src": "assets/sample-video-thumb.svg"
+      }
+    ]
   },
   {
     "category": "video",
     "description": "A single film-emulation look built in DaVinci Resolve, tested across daylight, golden hour, and tungsten — node tree, before/afters, and what breaks first.",
-    "featured": true,
+    "featured": false,
     "gallery": [
       {
         "type": "image",
@@ -41,7 +127,7 @@
     "id": "color-grade-breakdown",
     "meta": "Video / Color",
     "role": "Color / Edit",
-    "sortOrder": 2,
+    "sortOrder": 5,
     "status": "planned",
     "subcategory": "Color",
     "tags": [
@@ -59,36 +145,7 @@
   },
   {
     "category": "video",
-    "description": "A 15-second animated title and character-card sequence in After Effects — typography in motion, built for social and community content.",
-    "featured": true,
-    "gallery": [
-      {
-        "type": "image",
-        "src": "assets/sample-video-thumb.svg"
-      }
-    ],
-    "id": "motion-title-sequence",
-    "meta": "Video / Motion",
-    "role": "Motion Design / Animation",
-    "sortOrder": 3,
-    "status": "planned",
-    "subcategory": "Motion / Social",
-    "tags": [
-      "motion-social",
-      "after-effects",
-      "typography",
-      "animation",
-      "title-design"
-    ],
-    "thumb": "assets/sample-video-thumb.svg",
-    "title": "Motion Title Sequence",
-    "type": "video",
-    "viewerSrc": "assets/sample-video-thumb.svg",
-    "year": "2026"
-  },
-  {
-    "category": "video",
-    "description": "A complex topic taught in sixty seconds: script, AI-assisted visuals and voice (ElevenLabs, Firefly), captions, and one clear learning objective. Education media, end to end.",
+    "description": "The same scene shot on iPhone (Blackmagic Camera app) and Canon + Sigma 18-35mm f/1.8 — settings, aspect ratio, and the reasoning behind every choice. A cheat sheet you can actually use.",
     "featured": false,
     "gallery": [
       {
@@ -96,52 +153,23 @@
         "src": "assets/sample-video-thumb.svg"
       }
     ],
-    "id": "educational-explainer",
-    "meta": "Video / Instructional",
-    "role": "Script / Production / AI Workflow",
-    "sortOrder": 4,
-    "status": "planned",
-    "subcategory": "Instructional Media",
+    "id": "cinematic-settings",
+    "meta": "Video / Education",
+    "role": "Direction / Camera / Edit",
+    "sortOrder": 6,
+    "status": "in-production",
+    "subcategory": "Education / Camera Craft",
     "tags": [
       "education",
-      "instructional-design",
-      "ai-workflow",
-      "explainer",
-      "elevenlabs"
+      "cinematic",
+      "mobile-filmmaking",
+      "camera-craft",
+      "tutorial"
     ],
     "thumb": "assets/sample-video-thumb.svg",
-    "title": "60-Second Explainer",
+    "title": "Cinematic Settings, Explained",
     "type": "video",
     "viewerSrc": "assets/sample-video-thumb.svg",
-    "year": "2026"
-  },
-  {
-    "category": "design",
-    "description": "Seven posters in seven days under one visual system — modular type, spacing rules, and a palette that holds together across every layout.",
-    "featured": false,
-    "gallery": [
-      {
-        "type": "image",
-        "src": "assets/sample-design.svg"
-      }
-    ],
-    "id": "poster-series",
-    "meta": "Design / Branding",
-    "role": "Brand Design / Typography",
-    "sortOrder": 5,
-    "status": "planned",
-    "subcategory": "Branding / Typography",
-    "tags": [
-      "branding",
-      "typography",
-      "poster-design",
-      "design-system",
-      "photoshop"
-    ],
-    "thumb": "assets/sample-design.svg",
-    "title": "Seven Posters, One System",
-    "type": "image",
-    "viewerSrc": "assets/sample-design.svg",
     "year": "2026"
   },
   {
@@ -157,7 +185,7 @@
     "id": "visual-journal",
     "meta": "Photo / Journal",
     "role": "Photography / Direction",
-    "sortOrder": 6,
+    "sortOrder": 7,
     "status": "planned",
     "subcategory": "Visual Journal",
     "tags": [
