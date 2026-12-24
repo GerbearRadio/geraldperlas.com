@@ -1,46 +1,30 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Gerald Perlas — Analog Archive</title>
-
-  <!-- SEO — updated dynamically from data/site-config.json -->
   <meta name="description" id="metaDescription" content="Gerald Perlas is an LA digital storyteller and education-media producer turning complex topics into cinematic, teachable visuals — motion, color, design, and AI-assisted production." />
   <meta name="author" content="Gerald Perlas" />
-
-  <!-- Open Graph -->
   <meta property="og:type" content="website" />
   <meta property="og:title" id="ogTitle" content="Gerald Perlas — Analog Archive" />
   <meta property="og:description" id="ogDescription" content="Gerald Perlas is an LA digital storyteller and education-media producer turning complex topics into cinematic, teachable visuals — motion, color, design, and AI-assisted production." />
   <meta property="og:url" id="ogUrl" content="https://geraldperlas.com/" />
   <meta property="og:image" id="ogImage" content="https://geraldperlas.com/assets/profile-placeholder.png" />
   <meta property="og:site_name" content="Gerald Perlas" />
-
-  <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" id="twTitle" content="Gerald Perlas — Analog Archive" />
   <meta name="twitter:description" id="twDescription" content="Gerald Perlas is an LA digital storyteller and education-media producer turning complex topics into cinematic, teachable visuals — motion, color, design, and AI-assisted production." />
   <meta name="twitter:image" id="twImage" content="https://geraldperlas.com/assets/profile-placeholder.png" />
-
-  <!-- Canonical -->
   <link rel="canonical" id="canonicalLink" href="https://geraldperlas.com/" />
-
-  <!-- Favicon (emoji fallback — replace with a real favicon.ico for production) -->
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📷</text></svg>" />
-
-  <!-- Preconnect for contact form -->
   <link rel="preconnect" href="https://formspree.io" />
-
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
-
-<a class="skip-link" href="#projectGrid">Skip to projects</a>
-
-<!-- Analog Layers -->
-<div class="scanlines"></div>
-<div class="grain"></div>
+<a class="skip-link" href="#work">Skip to work</a>
+<div class="grain" aria-hidden="true"></div>
+<div class="scanlines" aria-hidden="true"></div>
 <div class="flicker" aria-hidden="true"></div>
 
 <div class="site-loader" id="siteLoader" aria-hidden="false">
@@ -53,77 +37,92 @@
 
 <header class="site-header">
   <div class="brand-row">
-    <h1 class="logo">YOUR NAME</h1>
-    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">LIGHT</button>
+    <a class="logo" href="#top">GERALD PERLAS</a>
+    <nav class="site-nav" aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#services">Services</a>
+      <a href="#aboutSection">About</a>
+      <a href="#contactSection">Contact</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">DARK</button>
   </div>
-
-  <nav class="filters" aria-label="Category filters">
-    <button data-filter="all" class="active">ALL</button>
-    <button data-filter="photo">PHOTO</button>
-    <button data-filter="video">VIDEO</button>
-    <button data-filter="design">DESIGN</button>
-    <button data-filter="featured">FEATURED</button>
-  </nav>
 </header>
 
-<main class="wrap">
-  <section class="about" aria-label="Intro">
-    <div class="about-copy">
-      <p class="about-kicker">ANALOG ARCHIVE • EDUCATION MEDIA • MOTION &amp; COLOR</p>
-      <h2>I turn complex topics into cinematic, teachable visuals.</h2>
-      <p>LA digital storyteller — motion, color, design, and AI-assisted production for education and social. Every project below shows the process, not just the final frame.</p>
+<main class="wrap" id="top">
+  <section class="hero" aria-label="Intro">
+    <p class="about-kicker"><span class="rec-dot" aria-hidden="true"></span> Analog Archive · Education Media · Motion &amp; Color</p>
+    <h1>I turn complex topics into cinematic, teachable visuals.</h1>
+    <p class="hero-sub">LA digital storyteller — motion, color, design, and AI-assisted production for education and social. Every project below shows the process, not just the final frame.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#work">See selected work</a>
+      <a class="btn" href="#contactSection">Get in touch</a>
+    </div>
+    <p class="availability">Available for full-time roles and freelance collaborations.</p>
+  </section>
+
+  <section class="section" id="work" aria-label="Selected work">
+    <div class="section-head">
+      <p class="about-kicker">01 · Selected Work</p>
+      <h2>Work</h2>
+    </div>
+    <nav class="filters" aria-label="Category filters">
+      <button data-filter="all" class="active">ALL</button>
+      <button data-filter="photo">PHOTO</button>
+      <button data-filter="video">VIDEO</button>
+      <button data-filter="design">DESIGN</button>
+      <button data-filter="featured">FEATURED</button>
+    </nav>
+    <div class="project-tools" aria-label="Project search and tags">
+      <label class="search-wrap" for="projectSearch">
+        <span class="search-label">SEARCH</span>
+        <input id="projectSearch" type="search" placeholder="Search title, tag, or category…" autocomplete="off" />
+      </label>
+      <div class="tools-row">
+        <div class="tag-chips" id="tagChips" aria-label="Tag filters"></div>
+        <label class="sort-wrap" for="sortSelect">
+          <span class="search-label">SORT</span>
+          <select id="sortSelect">
+            <option value="manual">MANUAL</option>
+            <option value="newest">NEWEST</option>
+            <option value="oldest">OLDEST</option>
+            <option value="title-az">TITLE A–Z</option>
+            <option value="title-za">TITLE Z–A</option>
+          </select>
+        </label>
+      </div>
+    </div>
+    <section class="grid" id="projectGrid" aria-label="Projects"></section>
+    <p class="empty-state" id="emptyState" hidden>No projects match that search yet.</p>
+  </section>
+
+  <section class="section services" id="services" aria-label="Services">
+    <div class="section-head">
+      <p class="about-kicker">02 · Services</p>
+      <h2>What I do</h2>
+    </div>
+    <div class="services-grid">
+      <article class="service"><h3>Motion &amp; Social Video</h3><p>Title sequences, animated cards, and short-form edits built to stop thumbs and teach fast.</p></article>
+      <article class="service"><h3>Educational Explainers</h3><p>Script-to-screen instructional media with clear learning objectives, captions, and AI-assisted voice/visual workflows.</p></article>
+      <article class="service"><h3>Color &amp; Camera Craft</h3><p>Film-look grading in DaVinci Resolve and mobile + mirrorless shooting systems you can replicate.</p></article>
+      <article class="service"><h3>Design &amp; Branding</h3><p>Poster systems, typography, and identity work in Photoshop, Illustrator, and Affinity.</p></article>
     </div>
   </section>
 
-
-  <section class="about" id="aboutSection" aria-label="About">
-    <div class="about-photo">
-      <img id="aboutPhoto" src="assets/profile-placeholder.svg" alt="Profile photo" fetchpriority="high" decoding="async" />
-    </div>
+  <section class="section about" id="aboutSection" aria-label="About">
+    <div class="about-photo"><span class="monogram" aria-hidden="true">GP</span><img id="aboutPhoto" src="assets/profile-placeholder.svg" alt="Profile photo" fetchpriority="high" decoding="async" /></div>
     <div class="about-copy">
-      <p class="about-kicker">ABOUT</p>
+      <p class="about-kicker">03 · About</p>
       <h2 id="aboutHeading">About</h2>
       <p id="aboutDescription">Write a short introduction here. Share your background, creative focus, and the kind of work you enjoy making.</p>
       <div class="about-actions" id="aboutActions" aria-label="Social links and BTS"></div>
     </div>
   </section>
 
-  <section class="project-tools" aria-label="Project search and tags">
-    <label class="search-wrap" for="projectSearch">
-      <span class="search-label">SEARCH</span>
-      <input id="projectSearch" type="search" placeholder="Search title, tag, or category…" autocomplete="off" />
-    </label>
-    <div class="tools-row">
-      <div class="tag-chips" id="tagChips" aria-label="Tag filters"></div>
-      <label class="sort-wrap" for="sortSelect">
-        <span class="search-label">SORT</span>
-        <select id="sortSelect">
-          <option value="manual">MANUAL</option>
-          <option value="newest">NEWEST</option>
-          <option value="oldest">OLDEST</option>
-          <option value="title-az">TITLE A–Z</option>
-          <option value="title-za">TITLE Z–A</option>
-        </select>
-      </label>
+  <section class="section contact" id="contactSection" aria-label="Contact" hidden>
+    <div class="section-head">
+      <p class="about-kicker">04 · Contact</p>
+      <h2 id="contactHeading">Contact</h2>
     </div>
-  </section>
-
-  <section class="grid" id="projectGrid" aria-label="Projects">
-    <!-- Project cards render from data/projects.json -->
-  </section>
-  <p class="empty-state" id="emptyState" hidden>No projects match that search yet.</p>
-
-  
-  <section class="contact" aria-label="Services">
-    <h2>Services</h2>
-    <p><strong>Motion &amp; Social Video</strong> — title sequences, animated cards, and short-form edits built to stop thumbs and teach fast.</p>
-    <p><strong>Educational Explainers</strong> — script-to-screen instructional media with clear learning objectives, captions, and AI-assisted voice/visual workflows.</p>
-    <p><strong>Color &amp; Camera Craft</strong> — film-look grading in DaVinci Resolve and mobile + mirrorless shooting systems you can replicate.</p>
-    <p><strong>Design &amp; Branding</strong> — poster systems, typography, and identity work in Photoshop, Illustrator, and Affinity.</p>
-  </section>
-
-  <section class="contact" id="contactSection" aria-label="Contact" hidden>
-    <h2 id="contactHeading">Contact</h2>
     <p id="contactDescription">Open to freelance, collaborations, and full-time opportunities.</p>
     <div class="contact-actions">
       <a class="tag-chip" id="contactEmailBtn" href="mailto:you@example.com">EMAIL</a>
@@ -131,7 +130,6 @@
       <a class="tag-chip" id="resumeBtn" href="assets/resume-placeholder.txt" target="_blank" rel="noopener">RESUME</a>
       <a class="tag-chip" id="btsLink" href="bts.html">BEHIND THE SCENES</a>
     </div>
-
     <div class="contact-form" id="contactFormWrap">
       <h3 id="contactFormHeading">Message</h3>
       <p class="small" id="contactFormDescription">This form uses Formspree (works on GitHub Pages).</p>
@@ -146,8 +144,6 @@
       </form>
     </div>
   </section>
-
-
 </main>
 
 <aside class="detail-panel" id="detailPanel" aria-hidden="true">
@@ -175,23 +171,17 @@
 </aside>
 
 <footer class="site-footer">
-  <p>© 2026 YOUR NAME — Analog Archive</p>
+  <p>© 2026 GERALD PERLAS — Analog Archive</p>
 </footer>
 
-<!-- Lightbox / Modal -->
 <div class="modal" id="modal" aria-hidden="true" role="dialog" aria-label="Project viewer">
   <div class="modal-backdrop" data-close="true"></div>
-
   <div class="modal-frame" role="document">
     <div class="modal-bar">
       <div class="modal-title" id="modalTitle">TITLE</div>
       <button class="modal-close" id="modalClose" aria-label="Close">✕</button>
     </div>
-
-    <div class="modal-body" id="modalBody">
-      <!-- Injected media -->
-    </div>
-
+    <div class="modal-body" id="modalBody"></div>
     <div class="modal-hud">
       <span id="modalMode">PLAY ▷</span>
       <span id="modalTC">00:00:00</span>
@@ -201,7 +191,6 @@
 </div>
 
 <div class="toast" id="toast" aria-live="polite" aria-hidden="true"></div>
-
 <script src="js/script.js"></script>
 </body>
 </html>
