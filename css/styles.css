@@ -85,7 +85,7 @@ body.flicker-on .grain{opacity:.05}
 .search-wrap input,.sort-wrap select{font:inherit;font-size:.92rem;background:var(--surface);color:var(--fg);border:1px solid var(--line);border-radius:10px;padding:.55rem .8rem}
 .search-wrap input{flex:1;min-width:0}
 .sort-wrap{display:flex;align-items:center;gap:.7rem;white-space:nowrap}
-.tag-chips{display:flex;gap:.4rem;flex-wrap:wrap}
+.tag-chips{display:flex;gap:.4rem;flex-wrap:nowrap;overflow-x:auto;max-width:100%;padding-bottom:.35rem;scrollbar-width:none;-webkit-overflow-scrolling:touch;mask-image:linear-gradient(to right,#000 92%,transparent)}.tag-chips::-webkit-scrollbar{display:none}.tag-chips .tag-chip{flex:0 0 auto;white-space:nowrap}
 .tag-chip{display:inline-block;font-family:var(--mono);font-size:.68rem;letter-spacing:.1em;text-decoration:none;background:var(--surface);color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:.42rem .8rem;cursor:pointer;transition:color .15s,border-color .15s,background .15s}
 .tag-chip:hover{color:var(--fg);border-color:var(--muted)}
 .tag-chip.is-active{background:var(--fg);color:var(--bg);border-color:var(--fg)}
