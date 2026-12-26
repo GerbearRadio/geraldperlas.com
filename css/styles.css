@@ -237,7 +237,7 @@ body{font-size:16.5px}
 html[data-theme="light"] .grain{opacity:.03}
 
 /* masthead header — double rule, serif nameplate */
-.site-header{border-bottom:3px double var(--line);background:color-mix(in srgb,var(--bg) 90%,transparent)}
+.site-header{border-bottom:3px double var(--line);background:var(--bg)}
 .logo{font-family:var(--serif);font-weight:700;font-size:1.12rem;letter-spacing:.22em}
 .site-nav a{font-family:var(--mono);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase}
 .theme-toggle{border-radius:2px}
@@ -266,6 +266,10 @@ html[data-theme="light"] .grain{opacity:.03}
 .search-wrap input,.sort-wrap select{border-radius:2px;background:var(--surface)}
 .tag-chip{border-radius:2px}
 .tag-chip.is-active{background:var(--rec);border-color:var(--rec);color:#fff}
+/* tag row wraps within its column instead of clipping behind SORT */
+.tools-row{flex-wrap:wrap}
+.tag-chips{flex:1 1 auto;min-width:0;flex-wrap:wrap;overflow:visible;mask-image:none}
+.sort-wrap{flex:0 0 auto}
 
 /* project cards — film stills, two across, letterboxed */
 .grid{grid-template-columns:repeat(2,1fr);gap:2.2rem 2rem}
