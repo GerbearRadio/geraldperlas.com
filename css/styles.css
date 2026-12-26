@@ -210,3 +210,111 @@ body.bts-locked .wrap,body.bts-locked .project-wrap{visibility:hidden}
 .process-cta p{margin:0;color:var(--muted);flex:1 1 320px}
 .process-cta strong{color:var(--fg)}
 @media (max-width:860px){.process-grid{grid-template-columns:1fr}}
+
+/* ============================================================
+   Editorial magazine × dark cinematic refresh (2026-12-26)
+   Dark = screening room (first-visit default).
+   Light = magazine paper. Structure unchanged.
+   ============================================================ */
+:root{
+  --bg:#f6f1e7; --surface:#fffdf7; --surface-2:#efe7d8;
+  --fg:#1a1712; --muted:#5f574c; --line:#ddd3c0;
+  --rec:#b3271e; --accent:var(--rec);
+  --shadow:0 1px 2px rgba(26,23,18,.06),0 10px 30px rgba(26,23,18,.08);
+  --shadow-lift:0 2px 4px rgba(26,23,18,.08),0 20px 44px rgba(26,23,18,.14);
+  --radius:4px; --max:1180px;
+  --serif:"Fraunces",Georgia,"Times New Roman",serif;
+}
+html[data-theme="dark"]{
+  --bg:#0c0b09; --surface:#151310; --surface-2:#1d1a16;
+  --fg:#f3efe6; --muted:#a89f91; --line:#2b2721;
+  --rec:#d64545;
+  --shadow:0 1px 2px rgba(0,0,0,.5),0 12px 34px rgba(0,0,0,.45);
+  --shadow-lift:0 2px 4px rgba(0,0,0,.5),0 22px 50px rgba(0,0,0,.6);
+}
+body{font-size:16.5px}
+.grain{opacity:.04}
+html[data-theme="light"] .grain{opacity:.03}
+
+/* masthead header — double rule, serif nameplate */
+.site-header{border-bottom:3px double var(--line);background:color-mix(in srgb,var(--bg) 90%,transparent)}
+.logo{font-family:var(--serif);font-weight:700;font-size:1.12rem;letter-spacing:.22em}
+.site-nav a{font-family:var(--mono);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase}
+.theme-toggle{border-radius:2px}
+
+/* hero — magazine cover line over a screening-room ground */
+.hero{padding:7.5rem 0 6rem;border-bottom:1px solid var(--line)}
+.hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(2.9rem,7vw,5.4rem);line-height:1.02;letter-spacing:-.015em;max-width:14ch}
+.hero-sub{font-family:var(--serif);font-style:italic;font-size:clamp(1.15rem,2vw,1.4rem);line-height:1.5;color:var(--fg);opacity:.88;max-width:46ch;border-left:2px solid var(--rec);padding-left:1.2rem}
+.hero-byline{font-family:var(--mono);font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:1.1rem 0 0;padding-top:1.1rem;border-top:1px solid var(--line)}
+.btn{border-radius:2px;font-family:var(--mono);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;padding:.85rem 1.6rem}
+.btn-primary{background:var(--rec);border-color:var(--rec);color:#fff}
+.btn-primary:hover{border-color:var(--rec)}
+
+/* sections — oversized issue numerals, hairline rules */
+.section{padding:5.5rem 0}
+.section-head{position:relative;margin-bottom:2.6rem;padding-right:7rem}
+.section-head[data-issue]::after{content:attr(data-issue);position:absolute;right:0;top:-2.2rem;font-family:var(--serif);font-style:italic;font-weight:600;font-size:clamp(4.5rem,9vw,7.5rem);line-height:1;color:transparent;-webkit-text-stroke:1px var(--line);pointer-events:none}
+.section-head h2,.about-copy h2,.contact h2{font-family:var(--serif);font-weight:600;font-size:clamp(2.1rem,4.5vw,3.2rem);letter-spacing:-.01em}
+.about-kicker{color:var(--rec)}
+.section-sub{font-family:var(--serif);font-style:italic;font-size:1.08rem}
+
+/* filters — editorial index tabs */
+.filters{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:.35rem 0}
+.filters button{border-radius:2px}
+.filters button.active{background:var(--rec);color:#fff}
+.search-wrap input,.sort-wrap select{border-radius:2px;background:var(--surface)}
+.tag-chip{border-radius:2px}
+.tag-chip.is-active{background:var(--rec);border-color:var(--rec);color:#fff}
+
+/* project cards — film stills, two across, letterboxed */
+.grid{grid-template-columns:repeat(2,1fr);gap:2.2rem 2rem}
+.card{border-radius:var(--radius);background:var(--surface)}
+.card .media{aspect-ratio:16/9;background:#000}
+.card .media::before,.card .media::after{content:"";position:absolute;left:0;right:0;height:7%;background:#000;z-index:2;pointer-events:none}
+.card .media::before{top:0}.card .media::after{bottom:0}
+.card:hover .media img{transform:scale(1.045)}
+.hud{top:calc(7% + .55rem);z-index:3;color:#e8e2d4;text-shadow:0 1px 6px rgba(0,0,0,.7)}
+.card[data-featured="true"]{border-color:color-mix(in srgb,var(--rec) 55%,var(--line))}
+.card[data-featured="true"] .meta::after{content:" · FEATURED";color:var(--rec)}
+.card h2{font-family:var(--serif);font-weight:600;font-size:1.45rem;line-height:1.2;margin:1.25rem 1.4rem .45rem}
+.card .meta{margin:0 1.4rem 1.4rem;padding-top:.8rem;border-top:1px solid var(--line)}
+
+/* Behind the Work — contact sheet */
+.process-card{border-radius:var(--radius);padding-top:1.9rem;position:relative;overflow:hidden}
+.process-card::before{content:"";position:absolute;top:0;left:0;right:0;height:.85rem;background:radial-gradient(circle at .45rem 50%,var(--bg) .18rem,transparent .2rem) repeat-x;background-size:1.15rem .85rem;background-color:var(--surface-2);border-bottom:1px solid var(--line)}
+.process-card h3{font-family:var(--serif);font-weight:600;font-size:1.3rem}
+.process-cta{border-radius:var(--radius)}
+.process-cta p{font-family:var(--serif);font-style:italic;font-size:1.05rem}
+.process-cta strong{font-style:normal}
+
+/* services — numbered columns */
+.services-grid{counter-reset:svc}
+.service{border-top:1px solid var(--line);padding-top:1.2rem;position:relative}
+.service::before{counter-increment:svc;content:"0" counter(svc);display:block;font-family:var(--serif);font-style:italic;font-size:1.6rem;color:var(--rec);margin-bottom:.6rem}
+.service h3{font-family:var(--serif);font-weight:600;font-size:1.25rem}
+
+/* about — drop cap + serif monogram */
+.about-photo{border-radius:var(--radius)}
+.about-photo .monogram{font-family:var(--serif);font-style:italic;font-weight:600}
+#aboutDescription::first-letter{font-family:var(--serif);font-weight:700;font-size:3.1em;line-height:.85;float:left;padding:.05em .12em 0 0;color:var(--rec)}
+.about-copy p{font-size:1.02rem}
+
+/* contact + forms */
+.contact-form h3{font-family:var(--serif);font-weight:600;font-size:1.35rem}
+.contact-form input,.contact-form textarea{border-radius:2px}
+.contact-form-row .tag-chip{background:var(--rec);border-color:var(--rec);color:#fff}
+
+/* detail + modal — screening room */
+.detail-shell{background:var(--surface)}
+.detail-copy h2{font-family:var(--serif);font-weight:600;font-size:2rem}
+.modal-frame{border-radius:var(--radius);border:1px solid var(--line)}
+.modal-title{font-family:var(--serif);font-style:italic;letter-spacing:.04em;font-size:.95rem;text-transform:none}
+.site-footer p{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
+
+@media (max-width:860px){
+  .grid{grid-template-columns:1fr}
+  .section-head{padding-right:4.5rem}
+  .section-head[data-issue]::after{font-size:4rem;top:-1.2rem}
+  .hero{padding:4.5rem 0 4rem}
+}
