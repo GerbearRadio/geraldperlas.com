@@ -194,3 +194,19 @@ body.bts-locked .wrap,body.bts-locked .project-wrap{visibility:hidden}
 .hud .tc{opacity:.75}
 .card.is-compact .media{aspect-ratio:16/9}
 .card.cat-video .hud .label,.card.cat-photo .hud .label,.card.cat-design .hud .label{font-weight:600}
+
+/* Behind the Work — public BTS teaser */
+.section-sub{color:var(--muted);max-width:62ch;margin:.6rem 0 0}
+.process-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;margin-top:2rem}
+.process-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:1.4rem 1.4rem 1.2rem}
+.process-meta{font-family:var(--mono);font-size:.66rem;letter-spacing:.16em;color:var(--rec);margin:0 0 .5rem}
+.process-card h3{margin:0 0 1rem;font-size:1.08rem;line-height:1.35}
+.process-strip{list-style:none;margin:0;padding:0;display:grid;gap:.85rem}
+.process-strip li{color:var(--muted);font-size:.93rem;line-height:1.55;padding-left:1rem;border-left:1px solid var(--line);position:relative}
+.process-strip li::before{content:"";position:absolute;left:-3.5px;top:.45em;width:6px;height:6px;border-radius:50%;background:var(--surface);border:1px solid var(--muted)}
+.process-strip li:last-child::before{background:var(--rec);border-color:var(--rec)}
+.process-strip span{display:block;font-family:var(--mono);font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--fg);margin-bottom:.15rem}
+.process-cta{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.6rem;margin-top:1.6rem;padding:1.3rem 1.4rem;border:1px dashed var(--line);border-radius:var(--radius);background:var(--surface-2)}
+.process-cta p{margin:0;color:var(--muted);flex:1 1 320px}
+.process-cta strong{color:var(--fg)}
+@media (max-width:860px){.process-grid{grid-template-columns:1fr}}
